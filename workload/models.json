@@ -1,0 +1,14 @@
+[
+  {
+    "bytes": 2481831936,
+    "filename": "gemma-4-E2B-it.litertlm",
+    "revision": "c6a1202a829ddd234650c1adaebfa7215c935c8b",
+    "sha256": "3bbd6af6e175fec302cf1a0ebbbf13a0dd15a446215e20abec980042d9f27415"
+  },
+  {
+    "bytes": 3199664784,
+    "filename": "gemma-4-E2B-it_coreai_4k_32k.litertlm",
+    "revision": "c6a1202a829ddd234650c1adaebfa7215c935c8b",
+    "sha256": "219d577d9d0b4c41a73af8adeb9a1762ddab1326183daaf543f8c39bc71a3772"
+  }
+]

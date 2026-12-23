@@ -1,0 +1,1 @@
+Summarize the attached excerpt for a reader new to Bash. Explain how it reads and executes a command, how quoting affects interpretation, and how commands can be combined. Write one concise factual paragraph of about 90 words.

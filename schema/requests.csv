@@ -1,0 +1,1 @@
+request_id,phase,block,position,arm,scored,qualified,completed,quality_pass,exclusion,input_ids,output_ids,submit_ns,first_chunk_ns,first_id_ns,last_id_ns,complete_ns,native_prefill_ns,pre_start_ns,pre_end_ns,post_start_ns,post_end_ns,cadence_ns,stop_reason,output_sha256,visible_ids_sha256,placement_log
