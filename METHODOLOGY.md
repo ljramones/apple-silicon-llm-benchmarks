@@ -12,13 +12,15 @@ Run latency first, with sampling off. If the sampler qualifies, repeat the same 
 
 Discard the first full-context warmup. Require two consecutive warmup durations within 1% of each other, allowing up to six warmups including the first. Exclude the cell if the engine fails to stabilize. Retain valid slow observations, exclusions and partial blocks. Keep the authorized two-hour window bounded, with 30 minutes reserved for restoring the host. The number of completed blocks is an outcome. [Predeclared request order](schema/planned-order.csv)
 
-## What counts as a completed task
+## Fixed-work eligibility
 
-The primary unit is a completed, coherent summary with at least two of the three factual checks and no material contradiction. Record the text, stop reason, native output count and quality decision for every request. A short completion can qualify. A cut-off sentence at the 128-ID cap fails the natural-summary gate. The analyzer's fixed-length subset requires both quality and exactly 128 output IDs. [Factual checks](workload/checklist.md)
+On 23 December 2026, before scoring, the study adopted a fixed-work endpoint while retaining the frozen prompt, generation cap and order. Both rehearsals reached the cap with unfinished answers. Every qualifying timed request must successfully process exactly 16,000 native input IDs and generate exactly 128 native output IDs. Record the answer verbatim, its hash, native counts and reported finish reason. Keep early stops and excluded cells for inspection. Report the factual checks as diagnostics. Completed-summary efficiency is outside the scope of this comparison. [Factual checks](workload/checklist.md)
+
+Report requested placement, runtime dispatch evidence and independent physical activity separately. A Core AI request or a selected NPU executor identifies a software path. Without an independently attributable hardware execution record, label the measurements provisional backend-plus-artifact results and withhold hardware-specific conclusions. A matched device event corroborates only the observed work. Verify Core AI compiled-cache reuse separately before arming.
 
 ## Timing and energy
 
-Measure wall time from submission through completion using a monotonic clock. Time to first token requires an observed first generated ID. Report time to first text chunk separately because a chunk can contain several IDs. Native prefill throughput uses processed input IDs divided by measured prefill time. Decode throughput uses the intervals between generated IDs, computed as (output count − 1) divided by the time from the first ID to the last.
+Measure wall time from submission through completion using a monotonic clock. Time to first token requires an observed first generated ID. Report time to first text chunk separately because a chunk can contain several IDs. Native prefill throughput uses processed input IDs divided by measured prefill time. Decode throughput uses the intervals between generated IDs, computed as (output count − 1) divided by the time from the first ID to the last. Keep runtime-reported TTFT and token rates explicitly labelled as native metrics.
 
 For each energy request, bracket the timed interval with at least 10 seconds of quiet, loaded-engine sampling on either side. Integrate a combined CPU + GPU + ANE channel once, or sum the three disjoint channels. Weight each interval by its overlap with the request. Subtract elapsed seconds times the mean of the pre- and post-request idle power. Preserve signed net joules. Missing rails, gaps or overlaps leave energy unavailable. The estimate covers only those three components. Report baseline drift and sensitivity to shifting the request boundary by one sample interval.
 

@@ -1,6 +1,6 @@
 # Apple Silicon LLM Benchmarks
 
-How long does an M4 Max take to summarize a 16,000-token input on Metal and on the Apple Neural Engine? How much CPU, GPU and Neural Engine energy does each completed summary use? The first study, ANE-1, compares two LiteRT-LM deployments of Gemma 4 E2B. This revision publishes the measurement protocol before scoring. Results are pending.
+ANE-1 compares two LiteRT-LM deployments of Gemma 4 E2B on one M4 Max. The workload processes exactly 16,000 native input IDs and generates exactly 128 native output IDs. The primary measure is wall seconds per fixed request. A separate sampled pass estimates incremental CPU + GPU + ANE joules per fixed request when coverage qualifies. Scored results are pending.
 
 | Arm | Requested backend | Model file |
 | --- | --- | --- |
@@ -22,9 +22,9 @@ Expected SHA-256 for the 67,181-byte prompt is `1b3b1cfc2a3b4f13a1933a92b37f7950
 
 ## Audit the comparison
 
-The protocol specifies run order, timing boundaries, energy coverage and inclusion rules. The two CSV templates contain column headers. Once reviewed observations are available, point the analyzer at the directory containing the populated `requests.csv` and `power.csv`. For a latency-only run, supply a header-only `power.csv`. Both commands use the Python standard library. [Protocol](METHODOLOGY.md) · [Planned order and CSV templates](schema/) · [Summary grading rubric](workload/checklist.md)
+The protocol specifies run order, timing boundaries, energy coverage and inclusion rules. The two CSV templates contain column headers. Once reviewed observations are available, point the fixed-work analyzer at the directory containing the populated `requests.csv` and `power.csv`. For a latency-only run, supply a header-only `power.csv`. Both commands use the Python standard library. [Protocol](METHODOLOGY.md) · [Planned order and CSV templates](schema/) · [Summary grading rubric](workload/checklist.md)
 
 ```sh
 python3 -B -m unittest discover -s analysis -p 'test_*.py'
-python3 -B analysis/analyze.py /path/to/reviewed/records
+python3 -B analysis/fixed.py /path/to/reviewed/records
 ```
