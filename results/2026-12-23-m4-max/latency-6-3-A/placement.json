@@ -1,0 +1,12 @@
+{
+  "arm": "A",
+  "matched": [
+    "Initialized InferenceContext from serialized data",
+    "Created a Metal device"
+  ],
+  "scored_boundary": true,
+  "compilation_in_scored_interval": false,
+  "observed_stage_fallback": false,
+  "physical_placement": "unconfirmed by worker logs",
+  "eligible": true
+}

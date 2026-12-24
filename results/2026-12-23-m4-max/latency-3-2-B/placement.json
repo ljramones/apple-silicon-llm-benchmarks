@@ -1,0 +1,13 @@
+{
+  "arm": "B",
+  "matched": [
+    "Initializing Apple CoreAI Dispatch backend",
+    "prefill_128_cache_16384",
+    "decode_cache_16384"
+  ],
+  "scored_boundary": true,
+  "compilation_in_scored_interval": false,
+  "observed_stage_fallback": false,
+  "physical_placement": "unconfirmed by worker logs",
+  "eligible": true
+}

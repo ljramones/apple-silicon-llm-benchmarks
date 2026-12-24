@@ -1,0 +1,6 @@
+metric,unit,metal,ane,orientation
+ttft_s,s,7.42,3.10,A/B
+wall_s,s,9.06,5.95,A/B
+prefill_tps,tokens/s,2158,5153,B/A
+decode_tps,tokens/s,77.8,45.0,B/A
+net_j,J,300.3,22.6,A/B
