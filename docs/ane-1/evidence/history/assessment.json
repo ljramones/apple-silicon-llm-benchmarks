@@ -1,0 +1,26 @@
+{
+  "requested_backend": "LiteRT NPU, Apple Core AI dispatch",
+  "runtime_observed": "NPU executor, 16,384-bucket prefill and ordinary decode signatures",
+  "historical_log_status": "verified Terminal unified-log capture",
+  "evidence": {
+    "B_reopen_cache": {
+      "source": "MetalPerformanceShadersGraph",
+      "workers": [
+        95236,
+        95654
+      ],
+      "resource_sha256": "eb74785fab5133904bc87afa002216567fa2154e91588e5f73f4f22b502c02bd",
+      "observation": "Same specialized AIModelCache model.aimodelx delegate resource loaded across fresh processes"
+    },
+    "B_ane_activity": {
+      "source": "ANEDriver open and MPSGraph ANE unload counters",
+      "full_worker_inferences": 259,
+      "reopen_worker_inferences": 6,
+      "failures": 0,
+      "scope": "Worker totals including short prompts. Stage coverage and fallback mix unresolved."
+    }
+  },
+  "compiled_reopen_confirmed": true,
+  "physical_execution_observed": true,
+  "interpretation": "ANE activity corroborated only for the attributed diagnostic event; partition coverage unresolved"
+}

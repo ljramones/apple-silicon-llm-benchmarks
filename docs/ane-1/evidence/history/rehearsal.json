@@ -1,0 +1,82 @@
+{
+  "attempt": "rehearsal-f6lkk1j9",
+  "exit_codes": {
+    "A-full": 0,
+    "A-reopen": 0,
+    "B-full": 0,
+    "B-reopen": 0
+  },
+  "arms": {
+    "A": {
+      "native_input": 16000,
+      "native_output": 128,
+      "supplied_cap": 128,
+      "rendered_ids": 15999,
+      "native_extra_id_observed_directly": false,
+      "render_ids_sha256": "c45f98860d263e2eff3b20f2742bfce3e67d7392ac8f81f14d94f39d4146aa0d",
+      "response_sha256": "4f122e02fa8b9385f99dfa6cf0a39de50483bab8f144676d0324e77fefdcf276",
+      "reported_reason": "stop",
+      "output_boundary": "ends within unfinished syntax at cap; EOS ID not exposed",
+      "fresh_session": true,
+      "thinking_content_observed": false,
+      "prompt_sha256": "1b3b1cfc2a3b4f13a1933a92b37f7950c8d685f5f02b89538d44701edbd27f4e",
+      "quality": {
+        "execution_order": true,
+        "quoting": true,
+        "combining_commands": false,
+        "completed_coherent_paragraph": false,
+        "eligible_completed_summary": false
+      },
+      "mtp": "OFF at engine and conversation; 128 plain steps",
+      "reopen_short_output": "Paris"
+    },
+    "B": {
+      "native_input": 16000,
+      "native_output": 128,
+      "supplied_cap": 128,
+      "rendered_ids": 15999,
+      "native_extra_id_observed_directly": false,
+      "render_ids_sha256": "c45f98860d263e2eff3b20f2742bfce3e67d7392ac8f81f14d94f39d4146aa0d",
+      "response_sha256": "8cbbe3c30609af431409b9ca255e4ff0313b10ad96d239dbc4483035d84c8e29",
+      "reported_reason": "stop",
+      "output_boundary": "ends within unfinished syntax at cap; EOS ID not exposed",
+      "fresh_session": true,
+      "thinking_content_observed": false,
+      "prompt_sha256": "1b3b1cfc2a3b4f13a1933a92b37f7950c8d685f5f02b89538d44701edbd27f4e",
+      "quality": {
+        "execution_order": true,
+        "quoting": true,
+        "combining_commands": true,
+        "completed_coherent_paragraph": false,
+        "eligible_completed_summary": false
+      },
+      "mtp": "OFF at engine and conversation; ordinary decode signature selected; executor counters unavailable",
+      "reopen_short_output": "Paris"
+    }
+  },
+  "receipt_file_hashes": {
+    "A-full-render-ids.u32le": "c45f98860d263e2eff3b20f2742bfce3e67d7392ac8f81f14d94f39d4146aa0d",
+    "A-full-rendered.txt": "59e61a3ad644678ff48b615a1690ef55b3d78e38375d1e3d0c1c2fbc1a2b2864",
+    "A-full.json": "f456840c83d6f5b8c3f2455a60298d96a065dd01afa342337e444f48280634ae",
+    "A-full.log": "da60d5eec5702cafee214042dccdc3ead68dd6cff20bec38254809646cf31619",
+    "A-reopen.json": "59c7c8c1fb95746a340459200ec63233a6aca3f4e7148f0a645c24f733479a38",
+    "A-reopen.log": "b36d92d54103dff704684b930f6b5a343b12934bfafe296b3554f40a11fcf5c4",
+    "B-full-render-ids.u32le": "c45f98860d263e2eff3b20f2742bfce3e67d7392ac8f81f14d94f39d4146aa0d",
+    "B-full-rendered.txt": "59e61a3ad644678ff48b615a1690ef55b3d78e38375d1e3d0c1c2fbc1a2b2864",
+    "B-full.json": "8d30d23ef9451eac080daf9759716bdba19d26fd9fd2926640837d70f8cfae2c",
+    "B-full.log": "f7919ade5c8dfd8e14c50e8504c5caee98b05e749df0e10ad745d370ce8fcd2b",
+    "B-reopen.json": "69bcd8cc3c24354030720be9b1cc9f4059c523a63f5c6fa2570fb5d0d958e0ae",
+    "B-reopen.log": "7ea4ef106c02333069dfe9628f876a60586977fda00776f8ab6de1e0c9399aae",
+    "prompt.txt": "1b3b1cfc2a3b4f13a1933a92b37f7950c8d685f5f02b89538d44701edbd27f4e",
+    "status.json": "1034307dfc4d5c6f34ae5514d035aa9a037c102c5c58c3cc194542ba0fe55a8b"
+  },
+  "A_placement_cache": "Metal environment, serialized Metal inference contexts on reopen; CPU auxiliaries and KV buffer-requirement warnings present.",
+  "B_placement_cache": "Core AI dispatch and NPU executor on prefill and ordinary decode; active final bucket 16384. Reopen loaded a model, JIT cache enabled; no explicit compiled-cache hit in worker log. Reopen created/deleted a 968924978-byte MPSGraph temp folder.",
+  "B_internal_placement": "Physical ANE activity and internal fallback mix not identified in worker logs. Both GPU and CPU registered, which does not prove fallback.",
+  "lock_unheld_at_review": true,
+  "cleanup": "Supervised worker exit codes are zero. Foreground controller returned to Terminal. Current lock observation is separate from release timestamp.",
+  "rehearsal_scored_cells": 0,
+  "status": "rehearsed; NOT ARMED",
+  "booking": null,
+  "timer": null
+}

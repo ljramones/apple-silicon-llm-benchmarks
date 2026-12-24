@@ -1,0 +1,31 @@
+reported_ttft_s 4.7744 3.6963
+prefill_tps 3358.1188 4355.1494
+decode_tps 101.8981 44.6028
+full_s 6.0427 6.567
+full_J 339.6397 25.945
+full_W 56.2056 3.953
+full_grossJ 342.0383 28.0297
+full_cpu_W 6.5606 0.7713
+full_gpu_W 49.5611 0.1028
+full_ane_W 0.0 3.0703
+front_s 4.8062 3.7491
+front_J 312.8651 19.3623
+front_W 65.0818 5.1721
+front_grossJ 314.6087 20.5874
+front_cpu_W 7.9401 0.9499
+front_gpu_W 57.17 0.0018
+front_ane_W 0.0 4.2069
+rest_s 1.2361 2.8146
+rest_J 25.909 6.4337
+rest_W 20.97 2.2826
+rest_grossJ 26.4156 7.342
+rest_cpu_W 1.1549 0.5094
+rest_gpu_W 19.8658 0.2373
+rest_ane_W 0.0 1.5558
+full_J 13.216761093689273
+front_J 16.241253071700292
+rest_J 4.158308379420576
+full_grossJ 12.213950259722795
+full_s 0.9208603662846953
+estimated fraction of median energy difference to first chunk 0.9356317534067374
+projected crossover IDs 84.856705113489

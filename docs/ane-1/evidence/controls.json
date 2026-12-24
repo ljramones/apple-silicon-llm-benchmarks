@@ -1,0 +1,1948 @@
+{
+  "latency-1-1-A": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.83,
+      7.0
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.78,
+      8.9
+    ],
+    "warm_ns": [
+      6045287625,
+      5994677750
+    ],
+    "canary": {
+      "ns": 5594792,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:03:47-05:00",
+    "worker_sha": "04897ed17170b86b48e953ffc8c6471ee3ca318cc56108661f2507df1c851839",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "ca331a0a54ced27bda899b6874503cfa5cd28c1c79ceb31738d7faecd7914750",
+    "drift_ns": null
+  },
+  "latency-1-2-B": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.76,
+      3.0
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.64,
+      7.8
+    ],
+    "warm_ns": [
+      6377698333,
+      6341225625
+    ],
+    "canary": {
+      "ns": 5626917,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:05:50-05:00",
+    "worker_sha": "fff7d8c193ecbe9bc4b7c6c1980085b83ae2fa2344e06d4283daca47821f2529",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "044c822851b81389091cff7e99000ba6b27c365781a86f5df297ad3c3db09415",
+    "drift_ns": null
+  },
+  "latency-1-3-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.6,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.53,
+      10.2
+    ],
+    "warm_ns": [
+      6372164167,
+      6345678125
+    ],
+    "canary": {
+      "ns": 5629416,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:07:58-05:00",
+    "worker_sha": "be411efbe1f6521e7de78fa6fed0df7c6059689852d407240c946ffda871b5d3",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "2c947c2ff503901634546c50da08c308777d0d1caf6d6bb475aaf3ab66cf491c",
+    "drift_ns": null
+  },
+  "latency-1-4-A": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.61,
+      3.9
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.7,
+      3.0
+    ],
+    "warm_ns": [
+      6044078917,
+      5998146750
+    ],
+    "canary": {
+      "ns": 5629917,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:10:05-05:00",
+    "worker_sha": "aec0564e217b603e1457d20f89f8953f0476f337b9a016a582bdfaa6c59d7457",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "9f5ea52ea1ab280f2027ad5b41adc07c0ed38e1df96f1a8a6556a1541b63fe79",
+    "drift_ns": null
+  },
+  "latency-2-1-B": {
+    "cpu-idle": [
+      2,
+      23.7,
+      0.52,
+      2.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.54,
+      3.6
+    ],
+    "warm_ns": [
+      6372262917,
+      6345262625
+    ],
+    "canary": {
+      "ns": 5590291,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:12:25-05:00",
+    "worker_sha": "44ea567d9f7503d84b62e166c00550babe971a75736fd75322972988877094c9",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "828a33e127b283206b86c5afbe94ba9b069b99912eae1e8b69aae748bf211b49",
+    "drift_ns": null
+  },
+  "latency-2-2-A": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.62,
+      2.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.58,
+      3.4
+    ],
+    "warm_ns": [
+      6043534417,
+      5997564416
+    ],
+    "canary": {
+      "ns": 5593375,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:14:31-05:00",
+    "worker_sha": "5edefb1694b37b5dc91341526f26508dedcd382d1bf3fa5aa585ecfef3c892a8",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "2d402325f6cabdc22a568421faefcb4cd6f9ded07cbf8da6fee02dad9897b9e2",
+    "drift_ns": null
+  },
+  "latency-2-3-A": {
+    "cpu-idle": [
+      1,
+      6.7,
+      1.05,
+      2.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      1.1,
+      3.6
+    ],
+    "warm_ns": [
+      6053404042,
+      6005813667
+    ],
+    "canary": {
+      "ns": 5590791,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:16:34-05:00",
+    "worker_sha": "d67b76c66cae1e353f7478af6121b9f7292fa9cae254ec726770f9f0550b62ec",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "d2ecf816dd850ce6cef2bf4acfdbbb8392f143485d410f4a42c7dba75857b83b",
+    "drift_ns": null
+  },
+  "latency-2-4-B": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.86,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.84,
+      3.1
+    ],
+    "warm_ns": [
+      6375910083,
+      6337920459
+    ],
+    "canary": {
+      "ns": 5612959,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:18:37-05:00",
+    "worker_sha": "16315bbee8390b7b9dd27fc54d1442522584c2680b34c677fc82cc47ad5bbfa0",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "c75daa06ccbc4d1a30209133436f05f9478ca94477b25938c92ac34f2c0591f1",
+    "drift_ns": null
+  },
+  "latency-3-1-A": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.9,
+      2.7
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.84,
+      4.1
+    ],
+    "warm_ns": [
+      6051229875,
+      6001587000
+    ],
+    "canary": {
+      "ns": 5604958,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:20:44-05:00",
+    "worker_sha": "cae0f8c8f7a5204d441a7e1cd245f146375ec506abdc529f4c2e861a1ecea4a6",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "cfdd46e38fba4446fc39edd04a8e4eef7f112704c64ae749361a125d1eb160ca",
+    "drift_ns": null
+  },
+  "latency-3-2-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.92,
+      3.1
+    ],
+    "pre-score-idle": [
+      1,
+      6.6,
+      1.18,
+      3.9
+    ],
+    "warm_ns": [
+      6375118708,
+      6347841458
+    ],
+    "canary": {
+      "ns": 5598084,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:22:47-05:00",
+    "worker_sha": "1c768f05ecbe75748127b7c8094c0a99dfda4160640cea555c8f2500c59675e2",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "e9db1838f02e4512a27d28a05bcb583d9298d89e4f8332930372fca3c8acee83",
+    "drift_ns": null
+  },
+  "latency-3-3-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.61,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.76,
+      3.3
+    ],
+    "warm_ns": [
+      6373450625,
+      6348619958
+    ],
+    "canary": {
+      "ns": 5591291,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:24:53-05:00",
+    "worker_sha": "048bb222411ef8bd168dc014d1c1c55f1f65f25b5bab77c71c57c3e14e59539c",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "644e4ead9ed72f220149e4086e746f440cdc8b6631b0a7045dad7777e37e50c5",
+    "drift_ns": null
+  },
+  "latency-3-4-A": {
+    "cpu-idle": [
+      2,
+      23.6,
+      0.84,
+      2.9
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.79,
+      3.8
+    ],
+    "warm_ns": [
+      6043304125,
+      6000771000
+    ],
+    "canary": {
+      "ns": 5604458,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:27:16-05:00",
+    "worker_sha": "d4700e073afdefa19daa92a271b6260116c661f558f9bf7a69668193fcb671ed",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "d53e2bba23895f026d86ece1a4cc23f49d64f79bb4d7ae49e9ad1d95affaa7ad",
+    "drift_ns": null
+  },
+  "latency-4-1-B": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.65,
+      3.0
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.52,
+      2.8
+    ],
+    "warm_ns": [
+      6379875333,
+      6343638667
+    ],
+    "canary": {
+      "ns": 5590375,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:29:20-05:00",
+    "worker_sha": "353fd9af2894a28385151edc45820b7bf9022fc156e5578b05378c1808d018a9",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "c49ff53d04e685689c9b142c5739fc9641909366dd604e9131191295d1d9c09a",
+    "drift_ns": null
+  },
+  "latency-4-2-A": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.67,
+      2.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.77,
+      2.9
+    ],
+    "warm_ns": [
+      6048294333,
+      6003533625
+    ],
+    "canary": {
+      "ns": 5600209,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:31:26-05:00",
+    "worker_sha": "6270dbd6a6b1a85fe5e391572507c4541c8f22b607e7af9bf736bdfec5040526",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "1c045cdeda454f01d9c37b6d4f587b164aedaee9cc29caf737e89d7773b5114f",
+    "drift_ns": null
+  },
+  "latency-4-3-A": {
+    "cpu-idle": [
+      1,
+      6.7,
+      1.17,
+      2.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      1.12,
+      2.9
+    ],
+    "warm_ns": [
+      6051352416,
+      6006589834
+    ],
+    "canary": {
+      "ns": 5600209,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:33:29-05:00",
+    "worker_sha": "9c4550c35bff521ac13fceb9350cedc2017d907eac22549b07bdb11331ed093e",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "fa9077aa50185f59627fb9e2568b14788bad41fba3b6a777c3af7fb10136d47c",
+    "drift_ns": null
+  },
+  "latency-4-4-B": {
+    "cpu-idle": [
+      2,
+      23.6,
+      0.94,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.88,
+      3.9
+    ],
+    "warm_ns": [
+      6369273250,
+      6348314417
+    ],
+    "canary": {
+      "ns": 5591292,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:35:49-05:00",
+    "worker_sha": "a461219bcb7f60fd10b3fc0db7ed123df92db132a632414556657f74f0c33e18",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "8c6cd2ceccb2af04ff2925bc9f43173c76e2221b8fb5bbf0ebf4d2751804c223",
+    "drift_ns": null
+  },
+  "latency-5-1-A": {
+    "cpu-idle": [
+      1,
+      6.7,
+      0.67,
+      2.8
+    ],
+    "pre-score-idle": [
+      1,
+      6.7,
+      0.61,
+      3.4
+    ],
+    "warm_ns": [
+      6047711542,
+      6002330000
+    ],
+    "canary": {
+      "ns": 5592208,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:37:56-05:00",
+    "worker_sha": "cf26dd7f72a78524bb3fc3bb8211031fa62642b463a0e2621b7ff7d7aa61f83e",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "9fd5f5727e41436369dfd13cba11c3ebf3df5057d73d85b0ab2e65a3633775c9",
+    "drift_ns": null
+  },
+  "latency-5-2-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.56,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.82,
+      9.6
+    ],
+    "warm_ns": [
+      6376886041,
+      6339939375
+    ],
+    "canary": {
+      "ns": 5611500,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:39:58-05:00",
+    "worker_sha": "3f9ec39f8181d16d9d95cce52b8fe45a7b59bd0eb456acee0949a1cd6791d0d4",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "aac81e9f4c91cd8102cfc5a17f086ff6d62bd1d330a938181783e98ba91dc205",
+    "drift_ns": null
+  },
+  "latency-5-3-B": {
+    "cpu-idle": [
+      2,
+      23.7,
+      0.69,
+      3.0
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.7,
+      3.6
+    ],
+    "warm_ns": [
+      6373970666,
+      6344345666
+    ],
+    "canary": {
+      "ns": 5595250,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:42:22-05:00",
+    "worker_sha": "d697f15abde0ec13dda4eb868823cc9f9904cc0d8807bbf924ab387369095f09",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "393a37a7fca9a6c910ca91907b6bb8cdd290a133dab808d258bdd8bf875114b5",
+    "drift_ns": null
+  },
+  "latency-5-4-A": {
+    "cpu-idle": [
+      5,
+      74.2,
+      1.33,
+      2.7
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      1.38,
+      3.3
+    ],
+    "warm_ns": [
+      6051005834,
+      6000237042
+    ],
+    "canary": {
+      "ns": 5591458,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:45:36-05:00",
+    "worker_sha": "ade0bc9b1a88e97dfe8eabd03ae624f76ba4a4b33849832ef7bb96123f2e6fb6",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "ba32d311582387e2e72ef0f00fd91f9c10fcdc96e5044e5d31761be1650fb289",
+    "drift_ns": null
+  },
+  "latency-6-1-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.86,
+      2.7
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.85,
+      4.2
+    ],
+    "warm_ns": [
+      6584219041,
+      6340964500,
+      6341013083
+    ],
+    "canary": {
+      "ns": 5591792,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:47:39-05:00",
+    "worker_sha": "90a6f5f90d83ea72050f10ad6844531264948c3ae76cbab46b3361602e7f6a6f",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "33037773ab112fa65a4c16bf213921688d472ac587ac659b0f80ddc8922acfa2",
+    "drift_ns": null
+  },
+  "latency-6-2-A": {
+    "cpu-idle": [
+      2,
+      23.5,
+      0.6,
+      3.0
+    ],
+    "pre-score-idle": [
+      3,
+      40.6,
+      1.38,
+      3.4
+    ],
+    "warm_ns": [
+      6061086167,
+      6005124125
+    ],
+    "canary": {
+      "ns": 5590667,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:50:09-05:00",
+    "worker_sha": "eb53bab3902e7ed2b09fb0d5f5b2aed9913b0da90443f7dd016b74795e1b1194",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "19fe597b985312fecec15a8e2a52a598190367a20184e972ccaa0aa8296efecf",
+    "drift_ns": null
+  },
+  "latency-6-3-A": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.69,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.8,
+      0.68,
+      4.4
+    ],
+    "warm_ns": [
+      6052407708,
+      6004997708
+    ],
+    "canary": {
+      "ns": 5591875,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:52:46-05:00",
+    "worker_sha": "9788411af06b3810164f141e9cb7f3cd51a5b839a78af1107070627df6b41d3a",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "74e9f4304283a9d2be7dd55d4af8416a487b6723f3e7f4b845059b6a41192b20",
+    "drift_ns": null
+  },
+  "latency-6-4-B": {
+    "cpu-idle": [
+      1,
+      6.8,
+      0.78,
+      2.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.5,
+      0.69,
+      3.5
+    ],
+    "warm_ns": [
+      6375049792,
+      6346014292
+    ],
+    "canary": {
+      "ns": 5589166,
+      "baseline": 5589792
+    },
+    "first_gate_saved": "2026-12-23T23:54:49-05:00",
+    "worker_sha": "5d52883a902e79783e824fbbd7efcc07a0d5cfac70202ce65e1d2be6488317bc",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "e7a793097d6875d73c4341f6b1023f6cc4e40e928bfad01304987fcc525eb5fc",
+    "drift_ns": null
+  },
+  "energy-1-1-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.81,
+      6.2
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.66,
+      6.1
+    ],
+    "warm_ns": [
+      6053810709,
+      6004460958
+    ],
+    "canary": {
+      "ns": 5621834,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T08:59:30-05:00",
+    "worker_sha": "8a5f87a36ccb36abd7e337beda0166c7da3c16bd8c8ced4505c5fd20ee78dcc9",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "2511e34248982b4154e621ef058898bf14784db423f196e520da60f03232263e",
+    "drift_ns": 16958
+  },
+  "energy-1-2-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.15,
+      5.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.38,
+      5.0
+    ],
+    "warm_ns": [
+      6375900834,
+      6385973708
+    ],
+    "canary": {
+      "ns": 5643875,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:01:54-05:00",
+    "worker_sha": "5a74eb1f3dba18324bf064681cba0a57b60468feb300348eb48f7fec443ca3c0",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "95a77d917b16060b6072346d4b83b1928d1ae85497d286ee9a2fa392e128050c",
+    "drift_ns": 17584
+  },
+  "energy-1-3-B": {
+    "cpu-idle": [
+      2,
+      22.2,
+      2.17,
+      5.5
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      1.95,
+      5.6
+    ],
+    "warm_ns": [
+      6409164500,
+      6379575250
+    ],
+    "canary": {
+      "ns": 5603125,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:04:40-05:00",
+    "worker_sha": "b0f71c30373fca2ff8cdb18108521a0f025824582758b4589297ea9150cd8767",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "66a2840b1a3a2795d0131b7ee4e3571cc549bf25ba32d8d98eaf9c8f8b64b5e3",
+    "drift_ns": 16916
+  },
+  "energy-1-4-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.39,
+      5.1
+    ],
+    "pre-score-idle": [
+      2,
+      22.2,
+      1.79,
+      5.9
+    ],
+    "warm_ns": [
+      6048787333,
+      6002253833
+    ],
+    "canary": {
+      "ns": 5609208,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:07:08-05:00",
+    "worker_sha": "94599f7b2d483f11316729df4a6bc690779f5ce628d6c983c096b31856b2a4ea",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "34a03cf882ee56fdd9e3dca8447e30e820490f3910d0c2958f37b2d82f48f450",
+    "drift_ns": 466459
+  },
+  "energy-2-1-B": {
+    "cpu-idle": [
+      1,
+      6.1,
+      0.97,
+      5.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      0.89,
+      4.8
+    ],
+    "warm_ns": [
+      6390906791,
+      6383246166
+    ],
+    "canary": {
+      "ns": 5602709,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:09:49-05:00",
+    "worker_sha": "4188b7e828bf9855ea09bfaa3d9ab7af23833c7a99a794ec5f7023e963601317",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "07d3e9ccb08801cb9b266c7b7028dd22f505cb10b85cf0d7de17cde97e0a8e67",
+    "drift_ns": 22417
+  },
+  "energy-2-2-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.25,
+      4.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.41,
+      5.3
+    ],
+    "warm_ns": [
+      6048242958,
+      6005710166
+    ],
+    "canary": {
+      "ns": 5607750,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:12:17-05:00",
+    "worker_sha": "d0f7d671ad7d1f14e15ff14adba6a1dfe734d0cbb597ae71f373cc0058fb3a70",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "4ec7a221ae12f831194e6055b1eb6e23dbfe2b6ebc2b95e9885fc5e412bb3777",
+    "drift_ns": 21250
+  },
+  "energy-2-3-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.49,
+      4.9
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.42,
+      6.2
+    ],
+    "warm_ns": [
+      6045081875,
+      6008589833
+    ],
+    "canary": {
+      "ns": 5596542,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:14:42-05:00",
+    "worker_sha": "a4cf3d4ad8f7786cefd70c00d4ca0f7361aeee4e0dc19e613578aa65c7d4a57f",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "d800985c4538f28c149c1ed1f4797f66fc20c368ad4e88cd74713dfba1f8ecdb",
+    "drift_ns": 22292
+  },
+  "energy-2-4-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.24,
+      5.5
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      1.19,
+      5.2
+    ],
+    "warm_ns": [
+      6390024250,
+      6381105792
+    ],
+    "canary": {
+      "ns": 5612292,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:17:06-05:00",
+    "worker_sha": "4e6e221036f16a5e51d3730216bf64878689716180c6761352840bb0d4fd1bfa",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "1e3318a4fdee6085f96f8741472fbb2066ddb13903896668d56efa0d9d45d7ec",
+    "drift_ns": 22458
+  },
+  "energy-3-1-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.02,
+      5.6
+    ],
+    "pre-score-idle": [
+      2,
+      22.2,
+      1.8,
+      5.3
+    ],
+    "warm_ns": [
+      6049436208,
+      6005482750
+    ],
+    "canary": {
+      "ns": 5742250,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:19:34-05:00",
+    "worker_sha": "d3a41823080256706e0168c3a5b3d4290bd307a12b9f1deeb491677ec92bc3db",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "1ef45803fd789ebd88f912fa02277d5ef88b9262f48249a83a7635ea2eb4cf0e",
+    "drift_ns": 21667
+  },
+  "energy-3-2-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.09,
+      5.2
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      1.27,
+      4.9
+    ],
+    "warm_ns": [
+      6396081042,
+      6386927791
+    ],
+    "canary": {
+      "ns": 5661958,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:22:15-05:00",
+    "worker_sha": "5e6fdb7c7605ab402bfd0b3ed144ae31aff1969d2a6babf80d4726acdb7552d4",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "130038b493d259de56a2c5479f098cc25dfa435b910eb80c91c30fbc0d377fa5",
+    "drift_ns": 22000
+  },
+  "energy-3-3-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.18,
+      4.9
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.54,
+      5.6
+    ],
+    "warm_ns": [
+      6369335083,
+      6364041333
+    ],
+    "canary": {
+      "ns": 5603208,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:24:43-05:00",
+    "worker_sha": "7d8a005b464df5090ddbde01cd1fc7ea7dae646dd66575fecc57675ed8d0fe52",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "1050cd0f1d89e2bc95414cbddb0e0f33ced0d4dcbc6ea770ef79188504a28a6a",
+    "drift_ns": 21625
+  },
+  "energy-3-4-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.48,
+      5.5
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.48,
+      5.9
+    ],
+    "warm_ns": [
+      6043179125,
+      6004702333
+    ],
+    "canary": {
+      "ns": 5596375,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:27:10-05:00",
+    "worker_sha": "c69d1dd3645d66d59cb455ec4e1e2dffc6c03810a22c20a3cef0daea79fe7b1a",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "1d941909b057ba1328eb51db0b70aa517f4c27d07686d7231e590c5f3c9352b1",
+    "drift_ns": 21417
+  },
+  "energy-4-1-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.42,
+      4.8
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.24,
+      5.3
+    ],
+    "warm_ns": [
+      6388119125,
+      6375513750
+    ],
+    "canary": {
+      "ns": 5605625,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:29:35-05:00",
+    "worker_sha": "d87abbb17e9556346bcc8a8378b02d12d409c7a4c17b7f54686cd8ef296102aa",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "b4840bfeb8f67bb7ad5c1ce6fdbb7a7676559fd7de626fd3e61aa6b9c2e634df",
+    "drift_ns": 42875
+  },
+  "energy-4-2-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.97,
+      6.5
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.77,
+      6.0
+    ],
+    "warm_ns": [
+      6046609958,
+      5999218333
+    ],
+    "canary": {
+      "ns": 5589666,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:32:03-05:00",
+    "worker_sha": "d227b5c0ec61416f12a317fd8636640f203c158725042faba95c7868d4163871",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "2b60a5bfb719a98e5f62106a88d591e8b131748259ae9f6a20d12530a7dd0eab",
+    "drift_ns": 27084
+  },
+  "energy-4-3-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.43,
+      5.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.84,
+      5.6
+    ],
+    "warm_ns": [
+      6050073166,
+      6005574625
+    ],
+    "canary": {
+      "ns": 5594375,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:34:28-05:00",
+    "worker_sha": "5a232dce9b6d5585aac4a07f9b1c2f6264bf9c3af2cd20453035a0684034f6be",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "a73aaf5866c0e807de15dceb8121446c59af20de05517804ddd6efdd0441ab10",
+    "drift_ns": 28792
+  },
+  "energy-4-4-B": {
+    "cpu-idle": [
+      1,
+      6.1,
+      1.93,
+      5.4
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      1.7,
+      9.7
+    ],
+    "warm_ns": [
+      6360881292,
+      6376058750
+    ],
+    "canary": {
+      "ns": 5586084,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:36:53-05:00",
+    "worker_sha": "c2635509c0e19064af4bac207de42779a936d9b29dcd6af812c198369c84f963",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "6ec5d78e3daaa5547ace4f816369110f817ef000836560e3723de55be5bf8ca8",
+    "drift_ns": 29666
+  },
+  "energy-5-1-A": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.79,
+      5.6
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.62,
+      5.8
+    ],
+    "warm_ns": [
+      6040911333,
+      6001469333
+    ],
+    "canary": {
+      "ns": 5600750,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:39:20-05:00",
+    "worker_sha": "3d2c63003b025b60f4fa34563cf9a12f917ea5930cb88dd694a2f038403a7cb4",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "7bbd1e17522a0fd9060a1eb1eaeb0253032e7e33845f175df491467fd577ff42",
+    "drift_ns": 30458
+  },
+  "energy-5-2-B": {
+    "cpu-idle": [
+      1,
+      6.0,
+      1.06,
+      6.8
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      1.06,
+      5.3
+    ],
+    "warm_ns": [
+      6379636541,
+      6356711917
+    ],
+    "canary": {
+      "ns": 5649208,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:41:45-05:00",
+    "worker_sha": "8ba0f89efcd82a7880522751b7116bdaa8be9788dddd4bdd066fa870ce6338f5",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "93ae6de559a8711e2c725955b187c2086f97d90cf726651de24e0e444e144003",
+    "drift_ns": 29667
+  },
+  "energy-5-3-B": {
+    "cpu-idle": [
+      5,
+      70.4,
+      2.81,
+      7.9
+    ],
+    "pre-score-idle": [
+      1,
+      6.0,
+      2.38,
+      4.7
+    ],
+    "warm_ns": [
+      6391343333,
+      6377299917
+    ],
+    "canary": {
+      "ns": 5609417,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:45:17-05:00",
+    "worker_sha": "07ff94e82124e37a658bccddb0b45e93ceb1e32283d9baa8cbd5058d41314b43",
+    "kv_warnings": 0,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "B",
+      "matched": [
+        "Initializing Apple CoreAI Dispatch backend",
+        "prefill_128_cache_16384",
+        "decode_cache_16384"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "da4fbd721d6cec2175627f60174d631dd35220404cec4bfbe4832b13d9e73481",
+    "drift_ns": 30583
+  },
+  "energy-5-4-A": {
+    "cpu-idle": [
+      2,
+      22.1,
+      1.26,
+      6.0
+    ],
+    "pre-score-idle": [
+      1,
+      6.1,
+      1.81,
+      6.7
+    ],
+    "warm_ns": [
+      6044091042,
+      6001246042
+    ],
+    "canary": {
+      "ns": 5612583,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:48:01-05:00",
+    "worker_sha": "4ed5268a263fea7ad566afc2476e62a5a139082dfb95a210562d589055f06e99",
+    "kv_warnings": 60,
+    "clock_markers": [
+      1,
+      1
+    ],
+    "placement": {
+      "arm": "A",
+      "matched": [
+        "Initialized InferenceContext from serialized data",
+        "Created a Metal device"
+      ],
+      "scored_boundary": true,
+      "compilation_in_scored_interval": false,
+      "observed_stage_fallback": false,
+      "physical_placement": "unconfirmed by worker logs",
+      "eligible": true
+    },
+    "request_sha": "278840cd3b5fd7e153954cf302f64a739d2c9b64c3d7074f068caa6c98ab2999",
+    "drift_ns": 28584
+  },
+  "energy-6-1-B": {
+    "cpu-idle": [
+      5,
+      70.3,
+      2.48,
+      4.6
+    ],
+    "pre-score-idle": [
+      9,
+      134.6,
+      2.73,
+      13.7
+    ],
+    "warm_ns": [
+      6360643500,
+      6340456041
+    ],
+    "canary": {
+      "ns": 5591625,
+      "baseline": 5665917
+    },
+    "first_gate_saved": "2026-12-24T09:51:30-05:00",
+    "worker_sha": "b04f0ebecb5f6923b9c2d9415d22d76c1f3886812c1b79a76ca2f7489b9ba5bc",
+    "kv_warnings": 0,
+    "clock_markers": [
+      0,
+      0
+    ],
+    "stream_bytes": 0,
+    "failure": "sudo: a password is required"
+  }
+}

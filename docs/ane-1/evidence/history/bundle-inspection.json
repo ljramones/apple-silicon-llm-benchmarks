@@ -1,0 +1,275 @@
+{
+  "A": {
+    "filename": "gemma-4-E2B-it.litertlm",
+    "sections": [
+      {
+        "name": "LlmMetadataProto",
+        "bytes": 8959,
+        "sha256": "8c879903435d161a10ff2e596548d3355bbe7e61ff703897fd7d0580081cb629"
+      },
+      {
+        "name": "SP_Tokenizer",
+        "bytes": 4689013,
+        "sha256": "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 3148552,
+        "model_type": "tf_lite_embedder",
+        "sha256": "80bdb8968007009c8301585d8a76db0b001a4622b15940eab3f55ab18f040efe"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 110112768,
+        "model_type": "tf_lite_per_layer_embedder",
+        "sha256": "faab658ec5ae3b68265609788bf6a8278831736c366691c9cd55ee7b0c684557"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 3676640,
+        "model_type": "tf_lite_audio_encoder_hw",
+        "prefer_activation_type": "fp32_fp16",
+        "sha256": "c3c4912e65eade8549a6560fa9837341f8292f6b0d6728533cc4c4c0f752181a"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 10120,
+        "model_type": "tf_lite_audio_adapter",
+        "backend_constraint": "cpu",
+        "sha256": "f1df08a5544bb90e344c5ee01709210c0435bca355f2d872417d4abbf0273e36"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 6772,
+        "model_type": "tf_lite_end_of_audio",
+        "sha256": "04c444c49f690a12f42cda1505005162917eea4698971dd59cc143edb5bfa81f"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 7886328,
+        "model_type": "tf_lite_vision_encoder",
+        "prefer_activation_type": "fp16",
+        "sha256": "de37714892bf53dc7ec988d65893c34c1056223fbb08040b9109d7e4056d147e"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 24592,
+        "model_type": "tf_lite_vision_adapter",
+        "backend_constraint": "cpu",
+        "sha256": "0b164cc1be51cd7f4914b82c0386de0ef997136f9c563fa781cc203b5ea82d12"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 6772,
+        "model_type": "tf_lite_end_of_vision",
+        "sha256": "db44f7e991207a8dfd967f2cc69f94c9924e60d6b432f1f8bca756c9c4befa6a"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 41764168,
+        "model_type": "tf_lite_prefill_decode",
+        "prefer_activation_type": "fp16",
+        "sha256": "5c3c6dee97e2dc27f01c22995a9a05c732000ec6ae2a6347d4bef7b7fbfd907e"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 4343976,
+        "model_type": "tf_lite_mtp_drafter",
+        "sha256": "b34adc37e7b4600b73414fafb5283ae4f5e4e292aefcad843abd739c7b1089a3"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 100663296,
+        "model_type": "tf_lite_embedder",
+        "sha256": "def1254d09f6c0bd7507931cc6033d7241a7ad529c4e1b90548e4df95a4696f6"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 1174405120,
+        "model_type": "tf_lite_per_layer_embedder",
+        "sha256": "35fb0298520dc115aba8f9f3a5e2bf1e4b3e1648c2e1613bccf6078d32b30904"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 84082688,
+        "model_type": "tf_lite_audio_encoder_hw",
+        "sha256": "83cb6e006719390baef79cbdd4a3e9afe39bd19b04d89cba16979534288b3f2d"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 9437184,
+        "model_type": "tf_lite_audio_adapter",
+        "sha256": "b1e7660eb6b7f335d094c7c14aaffd9db72e637e2d9525096e5ea34e1b58b1b5"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 216268800,
+        "model_type": "tf_lite_vision_encoder",
+        "sha256": "14cf641351685d287be011a94bdd86f99f73a1277a0dc01f8d05cbad94e57d96"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 4718592,
+        "model_type": "tf_lite_vision_adapter",
+        "sha256": "f4408700b561f7352b4720aeaa645dc8ffadf4c12b7918483e34a62ccfe9263f"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 675938304,
+        "model_type": "tf_lite_prefill_decode",
+        "sha256": "76ccec50e75355f187e302c347e908460d52cc4f182b449d3ca0bbb32c17d127"
+      },
+      {
+        "name": "TFLiteWeights",
+        "bytes": 40501248,
+        "model_type": "tf_lite_mtp_drafter",
+        "sha256": "4de47dea7a66641463d378b4a8da9c54ac5b6c2c67c8b85b9d6bced4fc42efb2"
+      }
+    ],
+    "template_sha256": "5cdb725e75377d5781c44649fcf72da05c3b13eaeb1e559f66b4366042487b5d",
+    "bos": [
+      2
+    ],
+    "stops": [
+      [
+        1
+      ],
+      [
+        50
+      ],
+      [
+        106
+      ]
+    ],
+    "metadata_context": null,
+    "tokenizer_sha256": "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03",
+    "declared_text_backends": [
+      "cpu",
+      "gpu"
+    ],
+    "max_context_tokens": 4096,
+    "is_dynamic_context": true
+  },
+  "B": {
+    "filename": "gemma-4-E2B-it_coreai_4k_32k.litertlm",
+    "sections": [
+      {
+        "name": "LlmMetadataProto",
+        "bytes": 12269,
+        "sha256": "04b18d6b8950d8209bbc5f064c250fe6efd4f1098191a2de328061651bd9c74c"
+      },
+      {
+        "name": "ExecutorMetadataProto",
+        "bytes": 294,
+        "sha256": "9744a0bd6635ca65a58b520fe1ddb01229a7773920a848c1d30a023936a817c4"
+      },
+      {
+        "name": "SP_Tokenizer",
+        "bytes": 4689013,
+        "sha256": "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 110107488,
+        "model_type": "tf_lite_embedder",
+        "sha256": "40bbfd71e865c110263619078e7bb4759a88adf9de7b704a5680e94e6747588a"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 1504740144,
+        "model_type": "tf_lite_per_layer_embedder",
+        "sha256": "7698e27df52a9a5f0df0e104eb0246b35133a0da8abf5f850d01b2c717b4daa6"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 93581488,
+        "model_type": "tf_lite_audio_encoder_hw",
+        "backend_constraint": "cpu",
+        "sha256": "588bcc480cc309cc685a5c59a428ae987611bbb0477249cabfae122e12caa78d"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 9439680,
+        "model_type": "tf_lite_audio_adapter",
+        "backend_constraint": "cpu",
+        "sha256": "ef09bcb3acab02908641178a0b19421d29fd194c35d10efbbba08beff0545ac0"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 6640,
+        "model_type": "tf_lite_end_of_audio",
+        "sha256": "74e900d8b0c23d3ad2906b98a6e0edad0e9a037d732e781be6111a255422c5e6"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 223512352,
+        "model_type": "tf_lite_vision_encoder",
+        "prefer_activation_type": "fp16",
+        "sha256": "e12ca15717c754d05b23843eaec0159308944e03405743f59c60b0b27de70ff3"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 4733376,
+        "model_type": "tf_lite_vision_adapter",
+        "backend_constraint": "cpu",
+        "sha256": "337706b00385b7c89eca1bf9395eb207aeecff30b90fcfb76cfcd36caf295631"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 6640,
+        "model_type": "tf_lite_end_of_vision",
+        "sha256": "cd126772e8d884f2a2e2294bb97173c641a3cce08ad2de0ab475236c8dcf6401"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 1170071848,
+        "model_type": "tf_lite_prefill_decode",
+        "prefer_activation_type": "fp16",
+        "sha256": "a162fb8fae1bb5a89723f23b7622922313aa20e8cb5fe6231f3a134f9905f4f4"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 8294976,
+        "model_type": "tf_lite_mtp_drafter",
+        "sha256": "a522925b8ac49b4a260d4be09f5bf7e1c69e06604bb4e05126195260e3f70ff9"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 69531632,
+        "model_type": "tf_lite_mtp_aux",
+        "sha256": "ef21b91ed73b62ae1939db4fe3cf67cbd38f3a847f932aeeb683af542ebf1045"
+      },
+      {
+        "name": "TFLiteModel",
+        "bytes": 787088,
+        "model_type": "tf_lite_aux",
+        "backend_constraint": "cpu,gpu,npu",
+        "sha256": "3705e85be6cc65cf894e0576c604a1e2cb1c7371891c6124a9a75b7506d5c13b"
+      }
+    ],
+    "template_sha256": "02b3091acf53c0b722e3db0c7a1b4980363edcc2d85549dafa339ff5dbfff629",
+    "bos": [
+      2
+    ],
+    "stops": [
+      [
+        1
+      ],
+      [
+        50
+      ],
+      [
+        106
+      ]
+    ],
+    "metadata_context": 32768,
+    "tokenizer_sha256": "e594c8a90eb08d8bda498ff4747977dc827ae0c3c56b5c0d41a605a22d02ef03",
+    "declared_text_backends": [
+      "cpu",
+      "gpu",
+      "npu"
+    ],
+    "max_context_tokens": 32768,
+    "is_dynamic_context": false
+  }
+}

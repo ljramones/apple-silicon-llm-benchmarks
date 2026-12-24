@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 603" width="1000" height="603" role="img">
+<title>Exploratory energy   /   Zero qualified energy observations</title><desc>Morning estimates only   /   A/B above-idle joules per fixed request   /   Higher ratios favor Core AI</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="30.00" y="39.00" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#112d43" text-anchor="start">Exploratory energy   /   Zero qualified energy observations</text>
+<text x="30.00" y="69.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#405a70" text-anchor="start">Morning estimates only   /   A/B above-idle joules per fixed request   /   Higher ratios favor Core AI</text>
+<line x1="350.00" y1="110.00" x2="350.00" y2="544.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="350.00" y="100.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#405a70" text-anchor="middle">12.0×</text>
+<line x1="472.50" y1="110.00" x2="472.50" y2="544.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="472.50" y="100.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#405a70" text-anchor="middle">12.5×</text>
+<line x1="595.00" y1="110.00" x2="595.00" y2="544.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="595.00" y="100.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#405a70" text-anchor="middle">13.0×</text>
+<line x1="717.50" y1="110.00" x2="717.50" y2="544.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="717.50" y="100.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#405a70" text-anchor="middle">13.5×</text>
+<line x1="840.00" y1="110.00" x2="840.00" y2="544.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="840.00" y="100.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#405a70" text-anchor="middle">14.0×</text>
+<line x1="648.11" y1="110.00" x2="648.11" y2="544.00" stroke="#007568" stroke-width="2"/>
+<text x="32.00" y="138.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Block 1    ABBA</text>
+<circle cx="818.61" cy="132.00" r="5.5" fill="#175aa3"/>
+<text x="966.00" y="138.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#175aa3" text-anchor="end">13.91×</text>
+<text x="32.00" y="168.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Block 2    BAAB</text>
+<circle cx="592.21" cy="162.00" r="5.5" fill="#175aa3"/>
+<text x="966.00" y="168.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#175aa3" text-anchor="end">12.99×</text>
+<text x="32.00" y="198.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Block 3    ABBA</text>
+<circle cx="635.58" cy="192.00" r="5.5" fill="#175aa3"/>
+<text x="966.00" y="198.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#175aa3" text-anchor="end">13.17×</text>
+<text x="32.00" y="228.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Block 4    BAAB</text>
+<circle cx="673.75" cy="222.00" r="5.5" fill="#175aa3"/>
+<text x="966.00" y="228.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#175aa3" text-anchor="end">13.32×</text>
+<text x="32.00" y="258.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Block 5    ABBA</text>
+<circle cx="648.11" cy="252.00" r="5.5" fill="#175aa3"/>
+<text x="966.00" y="258.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#175aa3" text-anchor="end">13.22×</text>
+<line x1="32.00" y1="274.00" x2="968.00" y2="274.00" stroke="#d6e1e8" stroke-width="1"/>
+<text x="32.00" y="305.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="start">Midpoint · both baselines</text>
+<rect x="643.11" y="294.00" width="10" height="10" fill="#007568"/>
+<text x="966.00" y="305.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.22×</text>
+<text x="32.00" y="338.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Earliest compatible origin</text>
+<rect x="642.50" y="327.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="338.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.21×</text>
+<text x="32.00" y="371.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Latest compatible origin</text>
+<rect x="643.51" y="360.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="371.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.22×</text>
+<text x="32.00" y="404.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Stream one interval earlier</text>
+<rect x="615.98" y="393.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="404.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.11×</text>
+<text x="32.00" y="437.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Stream one interval later</text>
+<rect x="656.32" y="426.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="437.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.27×</text>
+<text x="32.00" y="470.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Pre-request baseline only</text>
+<rect x="632.10" y="459.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="470.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">13.17×</text>
+<text x="32.00" y="503.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Post-request baseline only</text>
+<rect x="586.62" y="492.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="503.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">12.99×</text>
+<text x="32.00" y="536.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#112d43" text-anchor="start">Gross · no idle subtraction</text>
+<rect x="397.42" y="525.00" width="10" height="10" fill="#a73d16"/>
+<text x="966.00" y="536.00" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#112d43" text-anchor="end">12.21×</text>
+<text x="32.00" y="580.00" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#405a70" text-anchor="start">Five block ratios above, medians across blocks below. The vertical line marks the midpoint estimate.</text>
+</svg>

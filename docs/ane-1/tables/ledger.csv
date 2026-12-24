@@ -1,0 +1,49 @@
+request_id,phase,order,position,block,arm,attempted,recorded,fixed_work,qualified_energy,exploratory_energy,warmups,stable,canary_pct,gate_seconds,rescore_gate_seconds,input_ids,output_ids,output,finish,energy_reason
+latency-1-1-A,latency,ABBA,1,1,A,1,1,1,0,0,2,1,0.08944876660885726,6.7,6.8,16000,128,truncated,stop,unsampled
+latency-1-2-B,latency,ABBA,2,1,B,1,1,1,0,0,2,1,0.664157092070683,6.7,6.7,16000,128,truncated,stop,unsampled
+latency-1-3-B,latency,ABBA,3,1,B,1,1,1,0,0,2,1,0.7088635856217884,6.8,6.7,16000,128,truncated,stop,unsampled
+latency-1-4-A,latency,ABBA,4,1,A,1,1,1,0,0,2,1,0.7178263520359884,6.7,6.8,16000,128,truncated,stop,unsampled
+latency-2-1-B,latency,BAAB,1,2,B,1,1,1,0,0,2,1,0.008926986907553669,23.7,6.7,16000,128,truncated,stop,unsampled
+latency-2-2-A,latency,BAAB,2,2,A,1,1,1,0,0,2,1,0.0640989861518948,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-2-3-A,latency,BAAB,3,2,A,1,1,1,0,0,2,1,0.017871863568452717,6.7,6.8,16000,128,truncated,stop,unsampled
+latency-2-4-B,latency,BAAB,4,2,B,1,1,1,0,0,2,1,0.4144519152054382,6.7,6.8,16000,128,truncated,stop,unsampled
+latency-3-1-A,latency,ABBA,1,3,A,1,1,1,0,0,2,1,0.2713159988779523,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-3-2-B,latency,ABBA,2,3,B,1,1,1,0,0,2,1,0.14834183454410788,6.8,6.6,16000,128,truncated,stop,unsampled
+latency-3-3-B,latency,ABBA,3,3,B,1,1,1,0,0,2,1,0.02681674022932956,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-3-4-A,latency,ABBA,4,3,A,1,1,1,0,0,2,1,0.2623711222170755,23.6,6.7,16000,128,truncated,stop,unsampled
+latency-4-1-B,latency,BAAB,1,4,B,1,1,1,0,0,2,1,0.010429726186589328,6.7,6.7,16000,128,truncated,stop,unsampled
+latency-4-2-A,latency,BAAB,2,4,A,1,1,1,0,0,2,1,0.18635756035287887,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-4-3-A,latency,BAAB,3,4,A,1,1,1,0,0,2,1,0.18635756035287887,6.7,6.8,16000,128,truncated,stop,unsampled
+latency-4-4-B,latency,BAAB,4,4,B,1,1,1,0,0,2,1,0.026834629982652736,23.6,6.8,16000,128,truncated,stop,unsampled
+latency-5-1-A,latency,ABBA,1,5,A,1,1,1,0,0,2,1,0.04322164402539297,6.7,6.7,16000,128,truncated,stop,unsampled
+latency-5-2-B,latency,ABBA,2,5,B,1,1,1,0,0,2,1,0.38835076510896904,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-5-3-B,latency,ABBA,3,5,B,1,1,1,0,0,2,1,0.09764227363022737,23.7,6.8,16000,128,truncated,stop,unsampled
+latency-5-4-A,latency,ABBA,4,5,A,1,1,1,0,0,2,1,0.029804329034077703,74.2,6.8,16000,128,truncated,stop,unsampled
+latency-6-1-B,latency,BAAB,1,6,B,1,1,1,0,0,3,1,0.03577950664352958,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-6-2-A,latency,BAAB,2,6,A,1,1,1,0,0,2,1,0.01565353415655668,23.5,40.6,16000,128,truncated,stop,unsampled
+latency-6-3-A,latency,BAAB,3,6,A,1,1,1,0,0,2,1,0.03726435616924206,6.8,6.8,16000,128,truncated,stop,unsampled
+latency-6-4-B,latency,BAAB,4,6,B,1,1,1,0,0,2,1,-0.011198985579430332,6.8,6.5,16000,128,truncated,stop,unsampled
+energy-1-1-A,energy,ABBA,1,1,A,1,1,1,0,1,2,1,-0.7780382239979899,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-1-2-B,energy,ABBA,2,1,B,1,1,1,0,1,2,1,-0.38902793669586266,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-1-3-B,energy,ABBA,3,1,B,1,1,1,0,1,2,1,-1.1082407313767528,22.2,6.0,16000,128,truncated,stop,coverage rejected
+energy-1-4-A,energy,ABBA,4,1,A,1,1,1,0,1,2,1,-1.0008794692897949,6.0,22.2,16000,128,truncated,stop,coverage rejected
+energy-2-1-B,energy,BAAB,1,2,B,1,1,1,0,1,2,1,-1.115582879170307,6.1,6.0,16000,128,truncated,stop,coverage rejected
+energy-2-2-A,energy,BAAB,2,2,A,1,1,1,0,1,2,1,-1.0266122853546888,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-2-3-A,energy,BAAB,3,2,A,1,1,1,0,1,2,1,-1.2244266903309708,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-2-4-B,energy,BAAB,4,2,B,1,1,1,0,1,2,1,-0.9464487390125953,6.0,6.0,16000,128,truncated,stop,coverage rejected
+energy-3-1-A,energy,ABBA,1,3,A,1,1,1,0,1,2,1,1.3472311719356256,6.0,22.2,16000,128,truncated,stop,coverage rejected
+energy-3-2-B,energy,ABBA,2,3,B,1,1,1,0,1,2,1,-0.06987394979488526,6.0,6.0,16000,128,truncated,stop,coverage rejected
+energy-3-3-B,energy,ABBA,3,3,B,1,1,1,0,1,2,1,-1.1067758316967935,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-3-4-A,energy,ABBA,4,3,A,1,1,1,0,1,2,1,-1.227374139084636,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-4-1-B,energy,BAAB,1,4,B,1,1,1,0,1,2,1,-1.064117247040508,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-4-2-A,energy,BAAB,2,4,A,1,1,1,0,1,2,1,-1.3457839216494016,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-4-3-A,energy,BAAB,3,4,A,1,1,1,0,1,2,1,-1.2626729265536318,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-4-4-B,energy,BAAB,4,4,B,1,1,1,0,1,2,1,-1.4090040500063794,6.1,6.0,16000,128,truncated,stop,coverage rejected
+energy-5-1-A,energy,ABBA,1,5,A,1,1,1,0,1,2,1,-1.1501580414961965,6.0,6.1,16000,128,truncated,stop,coverage rejected
+energy-5-2-B,energy,ABBA,2,5,B,1,1,1,0,1,2,1,-0.29490371990976705,6.0,6.0,16000,128,truncated,stop,coverage rejected
+energy-5-3-B,energy,ABBA,3,5,B,1,1,1,0,1,2,1,-0.9971907459992768,70.4,6.0,16000,128,truncated,stop,coverage rejected
+energy-5-4-A,energy,ABBA,4,5,A,1,1,1,0,1,2,1,-0.9413127654358533,22.1,6.1,16000,128,truncated,stop,coverage rejected
+energy-6-1-B,energy,BAAB,1,6,B,1,0,0,0,0,2,1,-1.3112087593235122,70.3,134.6,,,,,password required before scoring
+energy-6-2-A,energy,BAAB,2,6,A,0,0,0,0,0,,,,,,,,,,skipped after failure
+energy-6-3-A,energy,BAAB,3,6,A,0,0,0,0,0,,,,,,,,,,skipped after failure
+energy-6-4-B,energy,BAAB,4,6,B,0,0,0,0,0,,,,,,,,,,skipped after failure

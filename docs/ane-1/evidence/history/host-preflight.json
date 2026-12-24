@@ -1,0 +1,37 @@
+{
+  "observed": "2026-12-23T15:19:54.896924-05:00",
+  "checks": {
+    "lock_and_hold": {
+      "pass": true,
+      "detail": "checked"
+    },
+    "competing_processes": {
+      "pass": true,
+      "detail": "checked"
+    },
+    "memory_pressure": {
+      "pass": true,
+      "detail": "checked"
+    },
+    "ac_mode_thermal": {
+      "pass": true,
+      "detail": "AC, High Power, nominal NSProcessInfo thermal state"
+    },
+    "display_readable": {
+      "pass": true,
+      "detail": "awake"
+    },
+    "time_machine": {
+      "pass": true,
+      "detail": "TIME MACHINE: automatic backups off; no backup running"
+    },
+    "runner_services": {
+      "pass": true,
+      "detail": "5 runner definitions inspected; 5 loaded"
+    }
+  },
+  "sampler_permission": false,
+  "marker_present": false,
+  "lock_path": "/tmp/dynamis-gpu-benchmark.lock",
+  "lock_inode": 204330753
+}

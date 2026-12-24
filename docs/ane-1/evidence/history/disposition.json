@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "observed": "2026-12-23T23:55:18.423740-05:00",
+  "plan_sha256": "1d452de6653670dd7aded31837e1de19dd485a7401a8cfbefb3ec65b92aed92f",
+  "job": "local.ane1.measure.20261223t2300",
+  "booking_closed": true,
+  "owned_fd_closed": true,
+  "lock_release_check": true
+}

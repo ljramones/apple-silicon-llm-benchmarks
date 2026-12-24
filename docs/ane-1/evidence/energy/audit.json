@@ -1,0 +1,182 @@
+{
+  "energy-1-1-A": {
+    "offset_ns": 1793780184903625584,
+    "raw_sha256": "bdae1e09b2da76553a8c8948cd07926288ca3734e88beb27a46fca97891b4753",
+    "frames": 228,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-1-2-B": {
+    "offset_ns": 1793780184903715375,
+    "raw_sha256": "523e98b4a99df4596c903cfe7fe4df68ee74308061bdcf706b4871fa45012226",
+    "frames": 232,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-1-3-B": {
+    "offset_ns": 1793780184903813459,
+    "raw_sha256": "b1c14cc5fdeac45c5a7b30adbdd9a495464a0e6ff27d4891ddb380c6e3408857",
+    "frames": 233,
+    "idle_checks": [
+      2,
+      1
+    ]
+  },
+  "energy-1-4-A": {
+    "offset_ns": 1793780184903910875,
+    "raw_sha256": "4c3bd8402d7a1135b899f97e977c98d276e98117b57ae819094feedc1147329b",
+    "frames": 227,
+    "idle_checks": [
+      1,
+      2
+    ]
+  },
+  "energy-2-1-B": {
+    "offset_ns": 1793780184904695125,
+    "raw_sha256": "9ff68cd34c62fb86603c66df807e3b385eac3fdff4ae59b43c9b653732337b3f",
+    "frames": 233,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-2-2-A": {
+    "offset_ns": 1793780184904807000,
+    "raw_sha256": "af11a0173d5bcc6f5f08b169195e9fc4800c6196bd6edf8acb49d49c62762aef",
+    "frames": 226,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-2-3-A": {
+    "offset_ns": 1793780184904918167,
+    "raw_sha256": "1f5f4a9f31a58965f927ee9f70eb0117b38842076aa4d7d384782ac718a7c43d",
+    "frames": 228,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-2-4-B": {
+    "offset_ns": 1793780184905030834,
+    "raw_sha256": "c0073fc2383f44eb965617ea415ce91304c6ba9f79e754197c7341c1f0d1785c",
+    "frames": 232,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-3-1-A": {
+    "offset_ns": 1793780184905154500,
+    "raw_sha256": "3f5cc44146fe3d2aaedc20f206d5ff97f9c89699c29a30a33c4d148409cc83ec",
+    "frames": 227,
+    "idle_checks": [
+      1,
+      2
+    ]
+  },
+  "energy-3-2-B": {
+    "offset_ns": 1793780184905267417,
+    "raw_sha256": "1822fc97cc4d096d0bcbfd6eaae4403cca5e4f69997a87c0c7652de1f7f8b66f",
+    "frames": 232,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-3-3-B": {
+    "offset_ns": 1793780184905380667,
+    "raw_sha256": "9a1ca0db1f077b26ecdbd41d1c4f5787cec5a5ead1e6f2c8f4610a8781d6ac23",
+    "frames": 233,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-3-4-A": {
+    "offset_ns": 1793780184905491792,
+    "raw_sha256": "c9655dfbb447362898af181132ad43202bc18ea20c119ff8b78c81bcee35e20f",
+    "frames": 226,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-4-1-B": {
+    "offset_ns": 1793780184906714750,
+    "raw_sha256": "e9158354d247ff83847afdac1bc605abb6760171364bd67320b324fded9e910e",
+    "frames": 233,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-4-2-A": {
+    "offset_ns": 1793780184906879750,
+    "raw_sha256": "def9c61bcb23b3a5d119004102280faf1b08a4f04bf7f0fe99213bd682210e9a",
+    "frames": 226,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-4-3-A": {
+    "offset_ns": 1793780184907028500,
+    "raw_sha256": "1ae69e912e420f9eebcc7f0c2aec8ad23a73b611a267290110e917d47754cc0c",
+    "frames": 226,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-4-4-B": {
+    "offset_ns": 1793780184907179834,
+    "raw_sha256": "2e03da2eeda1d8f87ecebb204acd95bf8e412971a202cd70717f0f4071f35e57",
+    "frames": 233,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-5-1-A": {
+    "offset_ns": 1793780184907328292,
+    "raw_sha256": "dcd70c0e2efdb7e81b88142dfd310ca22acb6ed6369e7fbd959095b6950916d0",
+    "frames": 227,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-5-2-B": {
+    "offset_ns": 1793780184907479750,
+    "raw_sha256": "116284147e2ea7e8301defd09798b5f63e090db9dce0c2bcc55f7fc5f210061a",
+    "frames": 233,
+    "idle_checks": [
+      1,
+      1
+    ]
+  },
+  "energy-5-3-B": {
+    "offset_ns": 1793780184907697792,
+    "raw_sha256": "2db6dbdac8a9865fe7981bc39064e1e1a32f436f382f07ecd33597d2e75e8875",
+    "frames": 232,
+    "idle_checks": [
+      5,
+      1
+    ]
+  },
+  "energy-5-4-A": {
+    "offset_ns": 1793780184907864125,
+    "raw_sha256": "482a23d25f026a35490f1d01cbd3e7b291fbf490a6090b23e3209f032d6d7a93",
+    "frames": 228,
+    "idle_checks": [
+      2,
+      1
+    ]
+  }
+}

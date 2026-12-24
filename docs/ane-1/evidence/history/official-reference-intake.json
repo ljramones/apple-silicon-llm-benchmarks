@@ -1,0 +1,53 @@
+{
+  "references": {
+    "article.html": {
+      "source": "https://developers.googleblog.com/en/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "sha256": "22331fcbb823df7938a4da205f3a3f708d6f6e095e0c53e8634ce97bcbc676a6",
+      "bytes": 55609
+    },
+    "results.jpg": {
+      "source": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma_4_E2B_on_Apple_Neural_Engine_updated.original.jpg",
+      "sha256": "f167c6c5e603eda36135baa053e7803c39e07ef27f47ad37dc8ce246a3406f9f",
+      "bytes": 201044
+    },
+    "coreai.html": {
+      "source": "https://developers.google.com/edge/litert/next/litert_lm_npu",
+      "sha256": "7b227a033f6554d99e80db6a53ca2ca8669c24bee95bb66be0c08f8d63d4abcd",
+      "bytes": 224570
+    },
+    "cli.html": {
+      "source": "https://developers.google.com/edge/litert-lm/cli/usage",
+      "sha256": "f0ba568c2b46a426397120728a23c1fb231b61a1cca7545ce5658157517379ed",
+      "bytes": 123876
+    },
+    "python.html": {
+      "source": "https://developers.google.com/edge/litert-lm/python",
+      "sha256": "55ce53ad5b18da318e2c5b82c8cf7b9e8f4f40697c37b1238d9744f3a197ad42",
+      "bytes": 135550
+    },
+    "model-revision.json": {
+      "source": "https://huggingface.co/api/models/litert-community/gemma-4-E2B-it-litert-lm/revision/c6a1202a829ddd234650c1adaebfa7215c935c8b",
+      "sha256": "7c70254d101827eb5678bdb122df49b34d257308252207f869a7e0ba66f3e65e",
+      "bytes": 14867
+    },
+    "model-card.md": {
+      "source": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/c6a1202a829ddd234650c1adaebfa7215c935c8b/README.md",
+      "sha256": "742124bdcd3d0fe7a5efc1a04026e1a45624b9f95cf600c0de7afccfbe448d3b",
+      "bytes": 17519
+    }
+  },
+  "reference_prompt": "Google identifies a roughly 24-page document. No document, prompt bytes or exact instruction identified in the recovered article.",
+  "source_checkpoint": "google/gemma-4-E2B-it (model card)",
+  "comparison_label": "backend plus model artifact pending per-file quantization evidence",
+  "reference_measurement": {
+    "input_ids": 16000,
+    "target_output_ids": 128,
+    "mtp": false,
+    "quantization": "INT4 per-channel QAT",
+    "energy": "CPU + GPU + ANE above idle",
+    "hardware": "48 GB M4 Pro; macOS 27.2.1"
+  },
+  "local_model_status": "Both actual SHA-256s verified during download; see verified-models.json",
+  "runtime_install": "The official SDK release 2.6.0.dev20261222 requires Python >=3.11 and coreai-core==1.0.0 on Darwin arm64. All 14 observed SDK releases are sdist-only. A wheels-only policy caused the first failure; subsequent source-build intake keeps a verified sdist and built wheel.",
+  "gpu_selection": "Standard unsuffixed file selected pre-score. The recovered official CLI documents --backend=gpu with this exact artifact on Linux/MacOS. The card specifically assigns the GPU-suffixed file to web use."
+}

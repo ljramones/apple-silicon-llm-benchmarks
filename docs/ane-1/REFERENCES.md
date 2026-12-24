@@ -1,0 +1,25 @@
+# References and evidence rights
+
+[Report](REPORT.md) · [Reproduction](REPRODUCE.md)
+
+### Experiment and runtime
+
+The following public materials were archived on 23 December 2026 and inspected locally on 24 December 2026. The [intake record](evidence/history/official-reference-intake.json) supplies exact source URLs, sizes and SHA-256 values. The URLs identify the sources even if living documentation changes.
+
+1. Google Developers Blog. [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/en/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/), 17 December 2026. See “Offloading inference to the Apple Neural Engine,” the [original benchmark image](https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma_4_E2B_on_Apple_Neural_Engine_updated.original.jpg) and HTML caption. The comparison uses the table values as printed. The original per-request records were unavailable.
+2. LiteRT Community. [Gemma 4 E2B IT LiteRT-LM model card](https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/blob/c6a1202a829ddd234650c1adaebfa7215c935c8b/README.md) and [artifact tree](https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/tree/c6a1202a829ddd234650c1adaebfa7215c935c8b), revision c6a1202a829ddd234650c1adaebfa7215c935c8b. The family-level quantization discussion does not pin each graph's precision. The model card's own smaller benchmarks use different settings.
+3. Google AI Edge. [LiteRT-LM Python API](https://developers.google.com/edge/litert-lm/python), [CLI backend examples](https://developers.google.com/edge/litert-lm/cli/usage) and [NPU and Apple Core AI setup](https://developers.google.com/edge/litert/next/litert_lm_npu). See [environment pins](evidence/history/requirements.lock) for what actually ran. Runtime documentation describes interfaces and does not certify device residency.
+4. Free Software Foundation. [GNU Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html), edition 5.3, 18 May 2025. The local Info file inspected 24 December 2026 came from Bash 5.3.20. [Upstream distribution](https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz) and [GNU FDL 1.3](https://www.gnu.org/licenses/fdl-1.3.html). Use the exact Info digest in the [builder](../../workload/make_prompt.py). Packaging and makeinfo versions can change the bytes.
+
+### Hardware and measurement
+
+5. Apple. [Apple introduces M4 Pro and M4 Max](https://www.apple.com/newsroom/2024/10/apple-introduces-m4-pro-and-m4-max/), 30 October 2024. [MacBook Pro technical specifications by model](https://support.apple.com/mac/macbook-pro). Product-family background only. The recorded [machine inventory](evidence/history/environment.json) controls the configuration here. No display size is inferred. The Google comparison machine's exact GPU configuration is unknown.
+6. Apple. *powermetrics(1)*, macOS build 26A434, local manual read 24 December 2026. The Description warns that subsystem power estimates may be inaccurate and cautions against cross-device energy comparison. Run `man 1 powermetrics` on that OS to read the local edition. The historical sampler and capture audit in the review package identify field conversions. The manual does not validate our XML timestamp model.
+7. Python Software Foundation. [Python 3.11 time clocks](https://docs.python.org/3.11/library/time.html#time.monotonic_ns), [statistics.median](https://docs.python.org/3.11/library/statistics.html#statistics.median) and [Python 3.12 summation changes](https://docs.python.org/3.12/library/functions.html#sum). Interpreter-specific floating-point order can affect final digits. The implementation in [analyze.py](../../analysis/analyze.py) specifies the exact estimator.
+8. Efron, B. (1979). [Bootstrap methods: Another look at the jackknife](https://doi.org/10.1214/aos/1176344552). *Annals of Statistics* 7(1), 1–26. General resampling background. The confidence intervals here use the disclosed empirical distribution of whole four-request blocks. Independence across sequential blocks is an assumption.
+
+Apple product links, the online Bash and Python documentation and the DOI are bibliographic pointers. They were not fetched in this offline review. No access date is assigned to an unvisited page. Source checks refer to retained copies and local manuals only.
+
+### Redistribution
+
+The project supplies its benchmark measurements, hashes, original prompts' construction instructions, truncated generated responses, local scripts and reviewer calculations for technical review. The manual is GNU FDL 1.3 or later with no invariant sections or cover texts. Its chapter text and rendered prompts are excluded. Respect the model provider's terms and the source projects' licenses. Weights, tokenizer files, proprietary binaries, third-party article text and graphics, credentials, unsanitized paths, system-wide XML plists and unrelated process logs are excluded. The report transcribes facts and links the original chart. No new license or permission to publish third-party materials is asserted. Confirm redistribution rights for the supplied reviewer script before public release.

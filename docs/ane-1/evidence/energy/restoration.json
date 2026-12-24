@@ -1,0 +1,9 @@
+{
+  "workers_closed": true,
+  "host_restored": true,
+  "cells": 20,
+  "all_blocks": false,
+  "errors": [
+    "worker failure; see energy-6-1-B"
+  ]
+}
